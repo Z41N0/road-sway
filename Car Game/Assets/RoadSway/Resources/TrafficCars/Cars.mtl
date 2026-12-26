@@ -1,0 +1,44 @@
+newmtl Paint
+Kd 0.8 0.8 0.8
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Trim
+Kd 0.93 0.94 0.96
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Glass
+Kd 0.03 0.08 0.2
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Dark
+Kd 0.02 0.02 0.03
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Rubber
+Kd 0.02 0.02 0.02
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Alloy
+Kd 0.6 0.64 0.69
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Tail
+Kd 1 0.02 0.02
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Lamp
+Kd 1 0.95 0.85
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Amber
+Kd 1 0.4 0.03
+Ks 0.04 0.04 0.04
+Ns 60

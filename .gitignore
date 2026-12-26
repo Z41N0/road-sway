@@ -1,0 +1,27 @@
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/bin/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/.vs/
+BuildWorkspace/
+Builds/
+*.csproj.user
+*.sln.DotSettings.user
+*.apk
+*.aab
+
+# The upload key and its passwords: never share or upload these.
+Signing/
+*.jks
+*.keystore
+upload-key.properties
+z41n0-itch.properties
+
+# Play Store notes and leaderboard IDs.
+GooglePlay/
+
+# Old reference pictures that the game does not use.
+Branding-Source/RoadSwayIcon.webp
+Branding-Source/TitleStyleReference.webp

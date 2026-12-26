@@ -1,0 +1,25 @@
+apply plugin: 'com.android.library'
+
+// Road Sway: the Google Play Games plugin's small Android library (it only holds the
+// AndroidManifest.xml with the game's Play Games ID, written by "ROAD SWAY > Set up Google
+// Play Games"). Unity 6 builds need a namespace for every library, which the plugin leaves out.
+android {
+    namespace "com.google.example.games.mainlibproj"
+    compileSdk 36
+
+    defaultConfig {
+        minSdk 26
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    sourceSets {
+        main {
+            if (file('AndroidManifest.xml').exists()) {
+                manifest.srcFile 'AndroidManifest.xml'
+            }
+        }
+    }
+}

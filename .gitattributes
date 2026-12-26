@@ -1,0 +1,2 @@
+# Keep every file exactly as it is, so Unity does not see changes that are only line endings.
+* -text

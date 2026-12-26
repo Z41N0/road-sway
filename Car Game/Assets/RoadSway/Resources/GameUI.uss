@@ -1,0 +1,97 @@
+:root {
+    --ui-gold: rgb(255,204,33);
+    --ui-ink: rgb(22,26,38);
+    --ui-panel: rgb(20,29,40);
+    --ui-raised: rgb(32,43,55);
+    --ui-line: rgb(69,80,92);
+    --ui-text: rgb(245,245,239);
+    --ui-muted: rgb(198,203,212);
+    color: var(--ui-text);
+    font-size: 22px;
+}
+/* The standard text system draws the ready-made Lilita One font asset (see GameUI.UseGameFont). */
+* { -unity-text-generator: standard; }
+Label { margin: 0; padding: 0; white-space: normal; -unity-font-style: normal; }
+.body-copy { font-size: 22px; color: var(--ui-muted); }
+.race-button { border-width: 0; background-color: rgba(0,0,0,0); margin: 0; padding: 0; height: 76px; flex-shrink: 0; -unity-text-align: middle-center; font-size: 30px; color: var(--ui-text); cursor: link; }
+.race-button:hover { color: var(--ui-text); }
+.race-button:active { translate: 0 2px; }
+.race-button:focus, .race-button:active, .race-button:hover { border-width: 0; }
+/* Captions sit on the button face, above its darker bottom edge, with a small drop shadow. */
+.button-caption { position: absolute; left: 24px; right: 24px; top: 0; bottom: 6px; -unity-text-align: middle-center; white-space: nowrap; text-shadow: 0 2px 0 rgba(10,12,16,.8); }
+.primary .button-caption { text-shadow: 0 2px 0 rgba(255,244,180,.55); }
+/* Settings rows: the caption on the left, the slanted ON/OFF switch on the right. */
+.toggle-switch { position: absolute; width: 108px; right: 18px; top: 15px; bottom: 19px; }
+.state-button .button-caption { right: 140px; -unity-text-align: middle-left; }
+.screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.menu-shade { position: absolute; left: 0; width: 576px; top: 0; bottom: 0; background-color: rgba(8,14,24,.8); }
+.menu-brand { position: absolute; left: 64px; top: 56px; align-items: center; }
+.brand-name { font-size: 76px; white-space: nowrap; text-shadow: 0 4px 3px rgba(0,0,0,.6); }
+.brand-accent { color: var(--ui-gold); }
+.menu-content { position: absolute; left: 64px; bottom: 80px; width: 448px; }
+.primary { color: var(--ui-ink); margin-top: 16px; }
+.primary:hover { color: var(--ui-ink); }
+.secondary { margin-top: 16px; }
+/* The big buttons: home (PLAY, LEADERBOARD, SETTINGS) and the pause, results, settings and
+   leaderboard panels all use the same size. */
+.big-button { height: 92px; font-size: 36px; }
+.big-button .button-caption { left: 24px; right: 24px; -unity-text-align: middle-center; }
+.road-icon { width: 32px; height: 32px; margin: 0; }
+.icon-button { width: 60px; height: 60px; align-items: center; justify-content: center; }
+.icon-button .button-caption { display: none; }
+.icon-button .road-icon { width: 24px; height: 24px; }
+.hud-top { position: absolute; left: 24px; right: 24px; top: 24px; flex-direction: row; justify-content: space-between; align-items: flex-start; }
+/* The badge grows with its reading; side padding clears the slanted edges and italic overhang. */
+.hud-readings { min-width: 150px; height: 76px; padding: 8px 26px 10px 20px; flex-shrink: 0; background-color: rgba(0,0,0,0); }
+.hud-stat { min-width: 0; flex-grow: 1; flex-shrink: 0; justify-content: center; }
+.hud-stat-label { font-size: 13px; letter-spacing: 1px; color: var(--ui-muted); white-space: nowrap; }
+.hud-stat-value { height: 42px; font-size: 36px; color: var(--ui-text); white-space: nowrap; -unity-text-align: middle-left; }
+/* Same lettering as the Play caption: charcoal ink. */
+.hud-distance .hud-stat-value { height: 48px; font-size: 34px; color: var(--ui-ink); padding-right: 4px; flex-shrink: 0; }
+.hud-distance .compact-distance { font-size: 29px; }
+.hud-distance .long-distance { font-size: 24px; }
+.hud-reading { height: 48px; flex-direction: row; align-items: center; justify-content: center; flex-shrink: 0; }
+.hud-unit { margin-left: 4px; margin-top: 8px; min-width: 17px; flex-shrink: 0; font-size: 22px; color: var(--ui-ink); white-space: nowrap; padding-right: 2px; }
+.hud-controls { flex-direction: column; align-items: center; }
+.hud-control { width: 64px; height: 64px; background-color: rgba(0,0,0,0); }
+.hud-control:hover { background-color: rgba(0,0,0,0); }
+/* Nearly opaque: Unity blends UI colours in linear space (and the 3D scene can be brighter than white), so .99 looks like a deep dim. */
+.modal-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(8,10,13,.82); align-items: center; justify-content: center; }
+/* Cards, wells and the player's leaderboard line are painted by UiPaint (Panel, Well, GoldPlate). */
+.modal-card { width: 560px; padding: 34px 32px 32px 32px; }
+.modal-title { font-size: 46px; text-shadow: 0 3px 0 rgba(9,10,14,.95); margin-bottom: 10px; -unity-text-align: middle-center; white-space: nowrap; }
+.title-accent { width: 112px; height: 10px; align-self: center; margin-bottom: 24px; flex-shrink: 0; }
+.result-card { width: 608px; }
+.result-summary { padding: 8px 24px; }
+.summary-row { height: 56px; flex-direction: row; justify-content: space-between; align-items: center; }
+.summary-label { font-size: 22px; color: var(--ui-muted); white-space: nowrap; }
+.summary-value { font-size: 32px; -unity-text-align: middle-right; white-space: nowrap; }
+.record-label { font-size: 22px; -unity-text-align: middle-center; color: var(--ui-gold); margin-top: 16px; }
+.toggle { margin-bottom: 16px; }
+.swipe-hand { position: absolute; width: 360px; height: 140px; }
+.tilt-phone { position: absolute; width: 184px; height: 184px; }
+.tilt-phone-glyph { position: absolute; left: 0; top: 0; right: 0; bottom: 0; transform-origin: 50% 48%; }
+.portrait .menu-shade { width: 100%; background-color: rgba(10,15,24,.22); }
+.portrait .menu-brand { left: 32px; right: 32px; top: 44px; justify-content: center; }
+.portrait .brand-name { font-size: 96px; height: 104px; }
+.portrait .menu-content { left: 96px; right: 96px; width: auto; bottom: 72px; }
+.portrait .big-button { height: 104px; font-size: 40px; }
+.portrait .menu-gap { margin-top: 18px; }
+.portrait .primary, .portrait .secondary, .portrait .toggle { min-height: 80px; }
+.portrait .modal-card { width: 608px; max-width: 92%; }
+
+/* Leaderboard panel. */
+.leaderboard-list { padding: 8px 16px; margin-bottom: 16px; }
+.board-row { height: 44px; flex-direction: row; align-items: center; }
+.board-player { height: 50px; margin: 4px -8px 2px -8px; padding: 0 20px 4px 22px; }
+.board-player Label { color: var(--ui-ink); }
+.board-rank { width: 52px; font-size: 23px; color: var(--ui-muted); white-space: nowrap; }
+.board-name { flex-grow: 1; flex-shrink: 1; font-size: 23px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.board-meters { flex-shrink: 0; margin-left: 12px; font-size: 23px; -unity-text-align: middle-right; white-space: nowrap; }
+.board-gap { height: 2px; margin: 6px 0; background-color: rgb(60,64,74); }
+.leaderboard-message { -unity-text-align: middle-center; margin-bottom: 16px; font-size: 26px; color: var(--ui-text); }
+.leaderboard-best { margin-bottom: 0; }
+
+/* Title art (Tools/make_title_art.py): the code sizes it to the image's own proportions. */
+.brand-logo { width: 480px; height: 299px; -unity-background-scale-mode: scale-to-fit; }
+.portrait .brand-logo { width: 600px; height: 373px; }

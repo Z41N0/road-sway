@@ -1,0 +1,34 @@
+newmtl Leaf
+Kd 0.16 0.5 0.1
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl LeafLight
+Kd 0.3 0.62 0.12
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Bark
+Kd 0.3 0.19 0.1
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Stone
+Kd 0.6 0.56 0.48
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Concrete
+Kd 0.74 0.74 0.72
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Steel
+Kd 0.6 0.64 0.69
+Ks 0.04 0.04 0.04
+Ns 60
+
+newmtl Lamp
+Kd 1 0.88 0.64
+Ks 0.04 0.04 0.04
+Ns 60

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Road Sway: Google's Play Games library (com.google.android.gms:play-services-games-v2:22.1.0)
+     is added to the Android build by RoadSway/Editor/PlayGamesSetup.cs, and only once the game's
+     Play Console IDs are set up (GooglePlay/LEADERBOARD.md). The Nearby library is not used. -->
+<dependencies>
+  <androidPackages>
+  </androidPackages>
+</dependencies>
