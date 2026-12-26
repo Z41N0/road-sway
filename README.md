@@ -1,14 +1,14 @@
 <h1 align="center">
-  <img src=".github/media/title.png" width="280" alt="Road Sway">
+  <img src=".github/media/title.png" width="800" alt="Road Sway">
 </h1>
 
 <p align="center">
-  An endless highway driving game for Android. Tilt your phone to change lanes and get through the traffic.<br>
-  Made with Unity and C#.
+  An endless highway drive for Android. Tilt your phone to change lanes and get through the traffic.<br>
+  Made with C# and Unity.
 </p>
 
 <p align="center">
-  <a href="https://z41n0.itch.io/road-sway"><b>Download for Android on itch.io</b></a>
+  <a href="https://z41n0.itch.io/road-sway"><b>Get it on itch.io</b></a>
 </p>
 
 <p align="center">
@@ -36,13 +36,13 @@ distance is saved on your phone. There is no online leaderboard yet.
   <img src=".github/media/shot1.png" width="200" alt="Road Sway screenshot">
 </p>
 
-## Open the project
+## Building from source
 
 1. Clone this repo.
 2. Open the `Car Game` folder in Unity 6000.5. Unity asks to upgrade the project the first time.
 3. Choose **ROAD SWAY > Open Game** and press Play.
 
-## Folders
+## Project layout
 
 | Folder | What's in it |
 |---|---|
@@ -54,7 +54,7 @@ distance is saved on your phone. There is no online leaderboard yet.
 [DEVELOPMENT.md](DEVELOPMENT.md) explains how the game works, where to change things, and how to
 build and test it.
 
-## Third-party files
+## Licences of files made by others
 
 - [Lilita One](Car%20Game/Assets/RoadSway/Fonts/LilitaOne-OFL.txt) font, SIL Open Font License
 - Liberation Sans font, SIL Open Font License
